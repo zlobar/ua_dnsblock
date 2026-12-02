@@ -38999,6 +38999,7 @@ zone "24parik-bet.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "24parik-bet.one"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "24parik-bet.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "24parik-bet.pro"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "24parik-bet.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "24parik-bet.win"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "24parik.bet"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "24parik.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
