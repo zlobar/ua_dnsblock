@@ -69500,7 +69500,6 @@ zone "pmuz3.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; }
 zone "pmuz4.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pmuz5.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pmuz6.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
-zone "pn.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pn5.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pn6.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pncl789.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
