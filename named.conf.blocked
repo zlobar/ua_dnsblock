@@ -45111,6 +45111,7 @@ zone "checkout.peer2pay.io"	{ type master; file "/usr/local/etc/namedb/primary/e
 zone "checkout.peertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout.pertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout.speedpayment.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "checkout1.globalnetworking.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout1.peertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkoutfx.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkpay-3dc.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
