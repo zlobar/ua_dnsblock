@@ -41559,6 +41559,7 @@ zone "anabol.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db
 zone "anadol24.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "analog.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "anarchycasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "anc.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "anchorcda.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "andreibondarenko.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "andreswari.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
