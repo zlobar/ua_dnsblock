@@ -41755,6 +41755,7 @@ zone "argest.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db
 zone "argocasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "argumenti.kg"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "argumenti.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "arina-books.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "aris.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "arkada-casino.live"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "arkada-kazino.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -43940,6 +43941,7 @@ zone "bookshop.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.d
 zone "booksto.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bookstore.kiev.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bookstore.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "bookvarka.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "boom-gos.club"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "boom-x8.casino"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "boombangcasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -45521,6 +45523,7 @@ zone "choiceoftheheart.org"	{ type master; file "/usr/local/etc/namedb/primary/e
 zone "christmasfix.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "chronovault.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "chuma24.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "chytatytsemodno.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ci-uah.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ciga.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ciga24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -49483,6 +49486,7 @@ zone "firtabo.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; 
 zone "firtoda.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "firtoso.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fish.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "fishbook.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fisher-lordfilm.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fishingforgyotaku.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fishkaua-store.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -51024,6 +51028,7 @@ zone "geo-restricted.stawki-bet.xyz"	{ type master; file "/usr/local/etc/namedb/
 zone "geobur.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "geopolitic.ro"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "geopolitika.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "georgesbooks.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ger341.website"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "gerald.vodka"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "geroi.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -79024,6 +79029,7 @@ zone "vivitr-giris.com"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "viviuz.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "vjtinvmost.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "vk.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "vk.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "vlasti.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "vlasti.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "vlc-club-slot.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -80360,6 +80366,7 @@ zone "www.amega.finance"	{ type master; file "/usr/local/etc/namedb/primary/empt
 zone "www.anadol24.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.anonymous-casino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.arcanebet.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "www.arina-books.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.armadnymagazin.sk"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.artcasino3.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.askgamblers.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
