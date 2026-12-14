@@ -45016,6 +45016,7 @@ zone "betrun.codes"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "bets-bc-pecxq.icu"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bets.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bets2fun.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "bets4.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bets4.fun"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bets60.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "betsafe-au.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -48517,9 +48518,11 @@ zone "checkout.paystack.com"	{ type master; file "/usr/local/etc/namedb/primary/
 zone "checkout.peer2pay.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout.peertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout.pertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "checkout.skypayra.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout.speedpayment.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout1.globalnetworking.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkout1.peertopay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "checkout2.globalnetworking.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkoutfx.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkpay-3dc.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "checkpay-3ds.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -62604,6 +62607,7 @@ zone "joycasinowin.buzz"	{ type master; file "/usr/local/etc/namedb/primary/empt
 zone "joycasinowin.live"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "joyelslotz.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "joyfulbet.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "joyfulpurchase.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "joygame535.fit"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "joygame535.ink"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "joygame535.live"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -66812,6 +66816,7 @@ zone "maneuverevaporation.top"	{ type master; file "/usr/local/etc/namedb/primar
 zone "mangacasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "mangocasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "manlifethemovie.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "mansikka.uk"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "mansionmok.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "manzaroils.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "map.ck.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -75740,6 +75745,7 @@ zone "pay.chatlpay.com"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "pay.dpayments.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.fk.money"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.ggbank.app"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "pay.nfpay.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.p2p-payments.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.p2p-payments.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.p2p-transactions.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -75751,6 +75757,7 @@ zone "pay.peer2pay.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "pay.qostiq.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.slotshopeepay.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.streampay.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "pay.thepayments.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.vd8b19m.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay.velpay.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pay0ne24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -75924,6 +75931,7 @@ zone "payexpert24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "payfast.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payforum24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payforus.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "payframe.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payfrfail.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payfrsolid.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payght.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -75968,6 +75976,7 @@ zone "payment-protect.info"	{ type master; file "/usr/local/etc/namedb/primary/e
 zone "payment-security.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payment-sys.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payment-system.cloud"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "payment.checkoutdirect.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payment.payflow.tech"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payment.pp.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "payment0nline.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -78400,6 +78409,7 @@ zone "pryntsyp.if.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.d
 zone "pryton.cc"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pryvit.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "psch.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "psectunnel.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "psenichka.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "psenichka.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "psenichna-gorilka.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -79365,6 +79375,7 @@ zone "refuelcasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "reg.roszdravnadzor.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "reg.supabets.co.za"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "reg2paidvip.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "region1c-lazy-offerings.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "regions.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "register.betfair.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "registeramo.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -79417,6 +79428,7 @@ zone "relaxkiev.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db
 zone "relaxkiev.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "relaxkiev.vip"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "relaxportal.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "relayo.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "reload.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "reloadbet.bet"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "reloadbet12.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -80641,6 +80653,7 @@ zone "samopomich.lviv.ua"	{ type master; file "/usr/local/etc/namedb/primary/emp
 zone "samosacasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "samson-core.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sande-pay.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "sandiaroja.uk"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sandscap.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sandsexpo.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sankiv.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
