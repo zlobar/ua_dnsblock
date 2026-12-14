@@ -66646,6 +66646,7 @@ zone "lxscwzmb.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "ly5.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "lyckycoin.cloud"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "lyckycoin.live"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "lykholit.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "lypypuu7.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "lyracasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "lysyanskarada.ck.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -70554,6 +70555,7 @@ zone "news-zp.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; 
 zone "news.by"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "news.church.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "news.gtrklnr.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "news.lykholit.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "news.mail.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "news.nashbryansk.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "news.rambler.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
