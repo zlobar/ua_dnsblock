@@ -41471,6 +41471,7 @@ zone "96lux.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; }
 zone "96lux.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "96lux.store"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "96luxe.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "96luxe.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "96trustedbet.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "9724tz3.life"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "972tmmb.life"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -42070,6 +42071,7 @@ zone "alco-expert.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "alco-expert.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco-expert.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco-expert.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "alco-fan.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco-gradus.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco-grands.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco-grands.xn--om-nmc"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -42175,6 +42177,7 @@ zone "alco.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db";
 zone "alco24.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alco24.site"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "alco24.store"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alcobar.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alcobar.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alcobar.pro"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -42428,6 +42431,7 @@ zone "alko-fan.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "alko-fan.kyiv.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alko-fan.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alko-fiesta.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "alko-in.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alko-in.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alko-in.kyiv.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "alko-in.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -49217,6 +49221,7 @@ zone "chancer.bet"	{ type master; file "/usr/local/etc/namedb/primary/empty.db";
 zone "chancer2.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "changamireltd.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "change-fix.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "chapman.club"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "chapo24.cc"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "chaser.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "chbzrnmb.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -49289,6 +49294,8 @@ zone "chytatytsemodno.com"	{ type master; file "/usr/local/etc/namedb/primary/em
 zone "ci-uah.xyz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ciga.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "ciga24.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "ciga25.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "cigalab.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "cigalab.store"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "cigar-opt.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "cigar-opt.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -53268,6 +53275,7 @@ zone "faav365ua.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db
 zone "faav365ua.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fabrikant.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "fabrikanty.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "fabrykanty.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "facct.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "faceinterfacedischarge.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "facilitobet.casino"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -73932,6 +73940,7 @@ zone "nickname.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "nickstegek.nl"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nicobaza.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nicolasparish.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "nicomarket.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "niftycasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nightrush.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nikopol-news.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -81001,6 +81010,7 @@ zone "pobeda2020.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empt
 zone "pobeda37.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pobeda39.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pobedarf.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "poblochka.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "poc0kie.click"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pochut-chut.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pochut-chut.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -85687,6 +85697,7 @@ zone "siga-ua.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.d
 zone "sigablok.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigalvov.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigamarket.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "sigamarket.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigamarket.space"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigamir.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigamir.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -85719,6 +85730,7 @@ zone "sigaropt.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "sigarvukr.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigasale.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigasale.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "sigashop.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigaua.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sigaua.tech"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "siggiopt.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -85878,6 +85890,7 @@ zone "sleeva.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; 
 zone "sleeva.here"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slgq1qh.life"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slivhub.life"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "slkad-a.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "sllotsplaying.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slm.games"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slobodnyvysielac.sk"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -86753,10 +86766,12 @@ zone "smokeshop.biz.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "smokeshop.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smokeshop.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smokeshops.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "smokeshops.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smokeua.store"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smokinslots.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smoky-casino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smoky-club.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "smoky-shop.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smoky-zerkalo.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smoky.bet"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "smoky.casino"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -89062,6 +89077,7 @@ zone "svit-tyutyunu.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/e
 zone "svitkavi.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "svitpd.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "svittsyharok.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "svittsyharok.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "svittsyharok.online"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "svk-portal.su"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "svoidomfond.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -89200,9 +89216,11 @@ zone "tabacoua.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "tabacoua.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabacoua.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabacoua.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "tabak-center.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-gilza.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-markeet.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-market.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "tabak-online.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-shop.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-ua.info"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabak-ua.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -89225,6 +89243,7 @@ zone "tabaki.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "tabaking.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabakking.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabakkos.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "tabakmarket.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabako.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabakorg.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tabakplus.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -96575,6 +96594,7 @@ zone "xn----7sbiklko5be.com"	{ type master; file "/usr/local/etc/namedb/primary/
 zone "xn----7sbikum0bd9p.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn----7sbit7ageeq.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn----7sbit7ageeq.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "xn----7sbit7agio.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn----7sbitdmm9ah.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn----8sbit2afiefi.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn----8sbmbaqpudl3am6d1d.xn--p1ai"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -96614,6 +96634,7 @@ zone "xn--80afo0afedo.com"	{ type master; file "/usr/local/etc/namedb/primary/em
 zone "xn--80afo0afhm.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--80afockk5ag.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--80afoxehdei"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "xn--80afoxehdei.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--80ahqgjaddr.xn--p1ai"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--80aikhbrhr.xn--j1amh"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--80alhaapmlnekcaki9k.xn--p1ai"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -96631,6 +96652,7 @@ zone "xn--c1aededbbe8af.xn--p1ai"	{ type master; file "/usr/local/etc/namedb/pri
 zone "xn--d1abj0abs9d.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--d1ahabhp2f.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--d1ahabhp2f.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "xn--d1ahabhp2f.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--d1ahahm1eza.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--d1ahahm1eza.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "xn--d1ahahm1eza.shop"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
