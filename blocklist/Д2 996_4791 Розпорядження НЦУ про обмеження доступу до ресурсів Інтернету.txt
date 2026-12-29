@@ -1,0 +1,5 @@
+checkout.globalnetworking.io
+checkout.peer2pay.io
+pay.peer2pay.io
+paymentpage.store
+proxy.p.cashforo.net
