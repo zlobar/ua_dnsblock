@@ -61660,6 +61660,7 @@ zone "amp-skobnikov.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty
 zone "amp-target-multimedia.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "amp-top-game739.cfd"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "amp.1win.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "amp.cosmolot24.od.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "amp.strana.best"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "amp.strana.news"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "amp.strana.one"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -84985,6 +84986,7 @@ zone "fireunlock.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db
 zone "firsi82.buzz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "first-btc.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "first.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "first.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "firstcasino.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "firstcasinoua-gc-prod-bgsp.egt-ong.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "firstcasinoua-lobby-prod-bgsp.egt-ong.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -92085,6 +92087,7 @@ zone "goxbet56.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "goxbet57.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "goxbet58.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "goxbet59.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "goxbet60.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "goxbet7.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "goxbet777.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "goxbetca.win"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -112821,6 +112824,7 @@ zone "neuropsy-center.ru"	{ type master; file "/usr/local/etc/namedb/primary/emp
 zone "nevabilet.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nevagrace.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nevelend.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "neveragain.org.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "nevmeste.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "new-1xbet.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "new-apex1.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -121571,6 +121575,7 @@ zone "pj-deals.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "pjnu8to.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pjxmrnmb.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pjybpfmb.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "pkmgo.cc"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pkrk-24-lvv4-v24.dp.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pkrk24-lvv-a.dp.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "pkrk24-lvv.dp.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -131982,6 +131987,7 @@ zone "slotcity-casino.net.ua"	{ type master; file "/usr/local/etc/namedb/primary
 zone "slotcity.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slotcity.sm.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slotcitycasino.co.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "slotcitycasino.sm.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slotcloud.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slotclub-ab.pro"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "slotclub-ad.pro"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
