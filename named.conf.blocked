@@ -68619,6 +68619,7 @@ zone "boostcasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "boostwin-casino.biz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "boostwin-casino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "boostwin-casino.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "boosty.to"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bootle.in.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bootlegger.net.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bopeconuc.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -78163,6 +78164,7 @@ zone "don-cashuz.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.d
 zone "don-tabak.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "donas61.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "donate.qiwi.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "donationalerts.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "donbanksmusic.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "donbas.cz"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "donbass-insider.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -137350,6 +137352,7 @@ zone "trex-la.fans"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "trff.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "trgamdom.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tribunal.dnr-online.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "tribute.tg"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "tridentprov.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "trikitaomsk.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "trinx24.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -147300,6 +147303,7 @@ zone "www.dazard1.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.
 zone "www.debilizator.tv"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.dennikvv.sk"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.dialogtut.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "www.donationalerts.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.donbass-insider.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.donbassitalia.it"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "www.donetsk-france.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
