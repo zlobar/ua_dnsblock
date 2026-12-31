@@ -61688,7 +61688,6 @@ zone "anapastar.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "anarchycasino.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "anastasiadesigner.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "anastasiia-egorova.ru"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
-zone "anc.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "anchorcda.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "andreibondarenko.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "andreswari.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
