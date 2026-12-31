@@ -68450,6 +68450,7 @@ zone "bonus.com.de"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "bonus.dude2.bet"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bonus.dude4bet.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bonus.dudebet.live"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "bonus.par1k24.top"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bonus.parik.io"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bonus.parik2-4.net"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "bonus.parik2-4.org"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
@@ -138082,6 +138083,7 @@ zone "uagra.com.ua"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"
 zone "uaid82826634.life"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "uakino-bay.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "uakino-lu.com"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
+zone "uakino.best"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "uakino.club"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "uakino.me"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
 zone "uakinogo.ec"	{ type master; file "/usr/local/etc/namedb/primary/empty.db"; };
